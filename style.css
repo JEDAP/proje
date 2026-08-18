@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(10, 15, 35, 0.75), rgba(10, 15, 35, 0.9)),
+        linear-gradient(135deg, #182848, #4b6cb7);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game {
+    width: 100%;
+    max-width: 800px;
+    background: rgba(20, 25, 50, 0.95);
+    border: 2px solid #6c63ff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 0 40px rgba(108, 99, 255, 0.4);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #a99cff;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #ccc;
+}
+
+.status {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background: #11152d;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.status div {
+    font-weight: bold;
+}
+
+.story {
+    background: #181d3a;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+}
+
+.emoji {
+    font-size: 80px;
+    margin-bottom: 15px;
+}
+
+.story h2 {
+    color: #ffd166;
+    margin-bottom: 15px;
+}
+
+.story p {
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #6c63ff;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #857dff;
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.4);
+}
+
+.reiniciar {
+    width: 100%;
+    margin-top: 20px;
+    background: #ef476f;
+}
+
+.reiniciar:hover {
+    background: #ff5c82;
+}
+
+@media (max-width: 600px) {
+
+    .game {
+        padding: 20px;
+    }
+
+    .story {
+        padding: 20px;
+    }
+
+    .opcoes {
+        grid-template-columns: 1fr;
+    }
+
+    .emoji {
+        font-size: 60px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritmos: Criando uma Aventura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game">
+        <header>
+            <h1>⚔️ Aventura dos Algoritmos</h1>
+            <p>Use sua lógica para encontrar o caminho certo!</p>
+        </header>
+
+        <section class="status">
+            <div>❤️ Vida: <span id="vida">100</span></div>
+            <div>⭐ Pontos: <span id="pontos">0</span></div>
+            <div>🎒 Inventário: <span id="inventario">Vazio</span></div>
+        </section>
+
+        <section class="story">
+            <div class="emoji" id="emoji">🏰</div>
+
+            <h2 id="titulo">A Floresta dos Algoritmos</h2>
+
+            <p id="texto">
+                Você acordou diante de uma floresta misteriosa.
+                Dizem que no centro dela existe o lendário
+                Cristal da Lógica.
+            </p>
+
+            <div id="opcoes" class="opcoes">
+                <button onclick="escolher(1)">
+                    🌲 Entrar na floresta
+                </button>
+
+                <button onclick="escolher(2)">
+                    🏠 Procurar uma aldeia
+                </button>
+            </div>
+        </section>
+
+        <button class="reiniciar" onclick="reiniciarJogo()">
+            🔄 Reiniciar aventura
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
